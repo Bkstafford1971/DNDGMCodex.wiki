@@ -14,137 +14,100 @@ The app uses a classic **sidebar + main content** layout:
 
 The design deliberately mimics old parchment tomes with red/gold accents — perfect for immersion without being distracting at the table.
 
+**Screenshot: Typical app layout with sidebar expanded and main content showing a table view**  
+![D&D Master Codex overall layout example](https://i.redd.it/the-dms-toolbox-a-free-browser-based-toolkit-for-dms-now-v0-qp08kuzqp7fg1.png?width=1700&format=png&auto=webp&s=28af3e98ab90d5b0c61eababe5a9f7eb8b2677fc)  
+*(Similar fantasy DM toolkit interface showing sidebar navigation, main dashboard, and thematic parchment-style background. Your app features a more focused red/gold parchment contrast.)*
+
 ## 2. Sidebar Navigation
 
 The sidebar is divided into collapsible sections. Click the arrow (▾) to expand/collapse.
 
 ### Main Sections
 
-- **Characters**  
-  Backgrounds (General Info)  
-  Feats (General Info) ← links to overview text  
-  Races (General Info)  
-  Alignment, Languages, Leveling Up, Multiclassing
+- **Characters** → Backgrounds, Feats, Races, Alignment, etc.
+- **Classes** → Individual class details (e.g., Barbarian features & archetypes)
+- **Races** → All Races table + individual entries with subraces
+- **Feats** → Local offline table of feats
+- **Combat** / **Equipment** / **Spells** / **Monsters** / etc.
 
-- **Classes**  
-  Individual class pages: Barbarian, Bard, Cleric, …, Wizard  
-  (each shows hit dice, proficiencies, equipment, features, archetypes, spellcasting)
-
-- **Races** (separate top-level entry)  
-  All Races (Table) ← compact list view  
-  Individual race pages: Dragonborn, Dwarf, Elf, …, Tiefling  
-  (includes subraces when available)
-
-- **Backgrounds**  
-  Table/list of all backgrounds from Open5e
-
-- **Feats**  
-  Full table of feats pulled from your local `feats.json`  
-  (offline-capable – no internet needed)
-
-- **Combat**  
-  Actions in Combat, Attacking, Combat Sequence, Cover, Damage and Healing, Mounted Combat, Underwater Combat
-
-- **Equipment**  
-  Adventuring Gear, Armor (General Info), Weapons (General Info), Coins, Equipment Packs, …, Tools, Trade Goods  
-  + direct links to Weapons table and Armor table
-
-- **Magic Items**  
-  Full browsable list with rarity color tags
-
-- **Spells**  
-  All Spells (complete list)  
-  Class-specific lists: Bard Spells, Cleric Spells, …, Wizard Spells
-
-- **Monsters**  
-  Complete monster list (paginated)
-
-- **Gameplay Mechanics**  
-  Abilities, Between Adventures, Environment, Movement, Rest, Saving Throws, Spellcasting, Time
-
-- **Running a Game**  
-  Conditions Info, Diseases, Madness, Magic Items, Monsters, NPCs, Objects, Pantheons, Planes, Poisons, Traps
-
-Quick-access repeated links at bottom:  
-Weapons • Armor
+**Screenshot: Dark-themed sidebar with fantasy RPG navigation**  
+![Fantasy RPG sidebar navigation example](https://www.shutterstock.com/shutterstock/photos/2690909539/display_1500/stock-vector-fantasy-rpg-main-menu-and-options-ui-dark-blue-crystal-theme-with-ornate-frame-play-and-settings-2690909539.jpg)  
+*(Illustrates a dark, ornate sidebar menu style similar to your collapsible categories with red accents and thematic framing.)*
 
 ## 3. Global Search Bar
 
 Located at the top of the main content area.
 
-- Type 2+ characters → automatically searches **monsters** (current limitation)
-- Results appear in a clean table format
-- Click any row → opens detail modal
-
-Future versions may expand search to spells, feats, conditions, etc.
+- Type 2+ characters → searches **monsters** (expandable in future)
+- Results appear in a clean table
+- Click row → opens detail modal
 
 ## 4. Main Content Views
 
 ### Welcome / Start Screen
 
-Shown when you first open the app or click the title “D&D Codex” at the top of the sidebar.
+Shown on load or when clicking the title.
 
 - Large D&D logo
-- Dice set illustration
-- Inspirational subtitle
-- Session quote at bottom
+- Dice illustration
+- Inspirational text
 
 ### List/Table Views
 
-Most categories show:
+Most categories display paginated tables (e.g., Feats: Name | Prerequisite | Source).
 
-- **Title** (e.g. “FEATS”, “MONSTERS”, “SPELLS”)
-- **Sortable/searchable table** (click row to view details)
-- **Pagination buttons** (← Previous | Next →) when results span multiple pages
+**Screenshot: Feats or rules table example**  
+![D&D feats sorted table example](https://external-preview.redd.it/i-couldnt-find-a-good-list-of-feats-sorted-by-ability-score-v0-fuSYi5JaCwomfoh6PVCFthc9JLiDktWwC2FdtiCcr10.jpg?auto=webp&s=e235eedac7ff57ccf4f0f20452eb68e3eb92e810)  
+*(Queryable feats table layout — your local feats table looks very similar with columns for Name, Prerequisite, and Source tag.)*
 
-Special tables:
-
-- **Feats** (local): Name | Prerequisite | Source
-- **Monsters**: Name | Type | Size | Source
-- **Magic Items**: usually Name | Type/Rarity | Source (with colored rarity tags)
+**Another feats popularity reference for context**  
+![Popular D&D feats chart](https://www.enworld.org/attachments/screenshot-2019-02-21-at-18-54-50-png.112326/)  
+*(Visual breakdown of feat usage; your table is more compact and source-tagged.)*
 
 ### Detail Modal
 
-Clicking any entry opens a large centered modal:
+Clicking any entry opens a large centered modal with rendered content:
 
-- **Close button** (×) top-right
-- **Header** in deep red with elegant font
-- **Content** rendered with proper formatting:
-  - Spell stat blocks (level, school, casting time, range, components, duration…)
-  - Monster stat blocks (AC, HP, Speed, ability scores grid, traits, actions)
-  - Class/race/archetype features with tables & subsections
-  - Markdown-rendered descriptions (bold, italics, lists, headers)
-- Scrolls independently if content is long
-- Click outside modal or × to close
+- Spell stat blocks
+- Monster abilities grid
+- Class features & tables
+- Markdown descriptions
+
+**Screenshot: Spell detail modal / tooltip style popup**  
+![D&D spell tooltip or modal example](https://i.imgur.com/Ni5sLy4.png)  
+*(Shows a clean spell detail popup with level, school, casting time, range, components, duration — very close to your spell modal formatting.)*
+
+**Screenshot: Monster stat block in digital tool**  
+![D&D monster stat block display](https://www.enworld.org/attachments/screen-shot-2021-10-25-at-1-53-37-pm-png.145688/)  
+*(Classic monster block layout with stats, traits, actions — your monster modal uses a similar grid for abilities and formatted actions/traits.)*
 
 ## 5. Visual & Thematic Elements
 
-| Element              | Description                                      | Purpose                              |
-|----------------------|--------------------------------------------------|--------------------------------------|
-| Sidebar background   | Near-black (#1a1a1a)                             | High contrast, low eye strain        |
-| Accent color         | Deep red (#b91c1c)                               | Headings, borders, hover states     |
-| Gold accents         | (#c9ad6a)                                        | Borders, submenu markers            |
-| Parchment background | Light tan (#fdf1dc / #fdfdfd)                    | Readable, thematic                  |
-| Rarity tags          | Colored pills (green uncommon, blue rare, etc.)  | Quick visual identification         |
-| Monster ability grid | 6-column centered grid with bold stats           | Classic 5e stat block feel          |
-| Source tags          | Small italic gray text (PHB, XGE, SRD…)          | Attribution & rules origin          |
+- Sidebar: Near-black with red hover accents
+- Content: Parchment tan (#fdf1dc)
+- Rarity tags: Colored pills (e.g., blue rare, orange legendary)
+- Monster grid: 6-column ability scores
+- Source tags: Italic gray (PHB, XGE, etc.)
+
+**Screenshot: Digital D&D character/journal reference for thematic feel**  
+![Digital D&D journal interface](https://preview.redd.it/my-digital-character-sheet-campaign-journal-v0-hqdnpu4pflqd1.jpeg?width=1080&crop=smart&auto=webp&s=2716523cb18e28e58d9a1e6ee6f11dbd3b1a9e8b)  
+*(Parchment-style layout with stats, feats, conditions — echoes your app's thematic design.)*
 
 ## 6. Mobile / Tablet Behavior
 
-- Sidebar becomes scrollable
-- Modal takes ~90% of screen width
-- Tables become horizontally scrollable if needed
-- Text sizes remain readable (no tiny fonts)
+- Sidebar scrolls
+- Modal ~90% width
+- Tables horizontally scrollable if needed
 
-Best experience still on desktop/laptop for DM screen sharing.
+Best on desktop for DM use.
 
 ## Quick Tips for Session Use
 
-- Pin the browser tab and use full-screen (F11)
-- Open feats or conditions in one tab, monsters in another
-- Use Ctrl+F / Cmd+F inside the modal for fast text search
-- Local feats work completely offline — great for travel games
+- Full-screen mode (F11)
+- Multi-tab: feats in one, monsters in another
+- Ctrl+F inside modals
+- Local feats fully offline
 
-Enjoy running smoother, faster sessions!
+Enjoy smoother sessions!
 
 Next: [[Getting Started]] or [[Customization & Extending]]
